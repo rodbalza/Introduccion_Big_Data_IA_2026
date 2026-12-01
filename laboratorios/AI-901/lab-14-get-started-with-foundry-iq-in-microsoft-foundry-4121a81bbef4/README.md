@@ -4,7 +4,7 @@
 
 ## Clases relacionadas
 
-- [🔖Clase 14 - Information Extraction y Foundry IQ](../../../clases/clase-14-ai-901-labs-13-y-14-4131a81b/README.md)
+- [🔖Clase 14 - Information Extraction y Foundry IQ](../../../clases/clase-14-information-extraction-y-foundry-iq-4131a81b/README.md)
 
 ### Módulo:
 
