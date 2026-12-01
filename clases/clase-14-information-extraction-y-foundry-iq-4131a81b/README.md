@@ -1,5 +1,7 @@
 # 🔖Clase 14 - Information Extraction y Foundry IQ
 
+## Extracción de información de documentos
+
 ![Imagen](assets/asset-001.png)
 
 ![Imagen](assets/asset-002.png)
