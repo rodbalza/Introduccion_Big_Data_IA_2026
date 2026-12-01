@@ -15,5 +15,5 @@ Apuntes publicados desde Notion, organizados cronológicamente.
 | 2026-11-25 | [🔖Clase 11 - RAG y AI-Azure](clase-11-rag-y-ai-azure-4121a81b/README.md) |
 | 2026-11-26 | [🔖Clase 12 - Agentes y análisis de textos](clase-12-ai-901-labs-9-y-10-4121a81b/README.md) |
 | 2026-11-30 | [🔖Clase 13 - Speech and Computer Vision](clase-13-ai-901-labs-11-y-12-4131a81b/README.md) |
-| 2026-12-01 | [🔖Clase 14 - (AI-901) Labs 13 y 14](clase-14-ai-901-labs-13-y-14-4131a81b/README.md) |
+| 2026-12-01 | [🔖Clase 14 - Information Extraction y Foundry IQ](clase-14-ai-901-labs-13-y-14-4131a81b/README.md) |
 | 2026-12-02 | [🔖Clase 15 - Examen Final](clase-15-examen-final-4131a81b/README.md) |
